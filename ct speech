@@ -1,0 +1,5 @@
+pip install pyttsx3
+import pyttsx
+speaker = pyttsx3.init()
+speaker.say("welcome manish")
+speaker.runAndWait()
