@@ -1,0 +1,39 @@
+def unit_converter():
+    print("Simple Unit Converter")
+    print("1. Meter to Kilometer")
+    print("2. Kilometer to Meter")
+    print("3. Centimeter to Meter")
+    print("4. Meter to Centimeter")
+    print("5. Kilogram to Gram")
+    print("6. Gram to Kilogram")
+
+    choice = int(input("Enter your choice (1-6): "))
+
+    if choice == 1:
+        m = float(input("Enter meters: "))
+        print("Kilometers:", m / 1000)
+
+    elif choice == 2:
+        km = float(input("Enter kilometers: "))
+        print("Meters:", km * 1000)
+
+    elif choice == 3:
+        cm = float(input("Enter centimeters: "))
+        print("Meters:", cm / 100)
+
+    elif choice == 4:
+        m = float(input("Enter meters: "))
+        print("Centimeters:", m * 100)
+
+    elif choice == 5:
+        kg = float(input("Enter kilograms: "))
+        print("Grams:", kg * 1000)
+
+    elif choice == 6:
+        g = float(input("Enter grams: "))
+        print("Kilograms:", g / 1000)
+
+    else:
+        print("Invalid choice!")
+
+unit_converter()
