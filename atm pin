@@ -1,0 +1,60 @@
+correct_pin = "1234"
+attempts = 3
+
+while attempts > 0:
+    pin = input("Enter ATM PIN: ")
+
+    if pin == correct_pin:
+        print("Access Granted!")
+        break
+    else:
+        attempts -= 1
+        print(f"Wrong PIN! Attempts left: {attempts}")
+
+if attempts == 0:
+    print("Your card is blocked!")
+
+correct_pin = "1234"
+balance = 5000
+attempts = 3
+
+while attempts > 0:
+    pin = input("Enter ATM PIN: ")
+
+    if pin == correct_pin:
+        print("Login successful!")
+
+        while True:
+            print("\n--- ATM Menu ---")
+            print("1. Check Balance")
+            print("2. Withdraw")
+            print("3. Exit")
+
+            choice = input("Choose option: ")
+
+            if choice == "1":
+                print("Your balance:", balance)
+
+            elif choice == "2":
+                amount = int(input("Enter amount: "))
+                if amount <= balance:
+                    balance -= amount
+                    print("Withdraw successful!")
+                else:
+                    print("Insufficient balance!")
+
+            elif choice == "3":
+                print("Thank you for using ATM!")
+                quit()
+
+            else:
+                print("Invalid choice!")
+
+        break
+
+    else:
+        attempts -= 1
+        print(f"Wrong PIN! Attempts left: {attempts}")
+
+if attempts == 0:
+    print("Your card is blocked!")
